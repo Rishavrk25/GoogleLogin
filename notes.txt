@@ -1,0 +1,2 @@
+npm i @react-oauth/google axios react-router-dom
+npm i axios express cors dotenv googleapis jsonwebtoken mongoose
